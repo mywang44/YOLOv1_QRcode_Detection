@@ -51,3 +51,7 @@ quant模式：
 代码参考：
 https://github.com/abeardear/pytorch-YOLO-v1/tree/master
 
+
+## 许可协议
+
+本仓库中 mywang44 的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。上游 YOLO 代码、第三方数据集、图片、工具链和其他第三方材料仍适用各自的原有条款。
